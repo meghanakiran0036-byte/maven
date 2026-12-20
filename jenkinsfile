@@ -10,7 +10,7 @@ stages {
     stage('Checkout') {
         steps {
             git branch: 'main',
-                url: 'https://github.com/Naveen04jan/ven.git',
+                url: 'https://github.com/meghanakiran0036-byte/maven.git',
                 credentialsId: 'github-token1'
         }
     }
